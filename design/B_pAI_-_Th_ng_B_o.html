@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-container-highest": "#e4e2e1", "on-tertiary-fixed-variant": "#643f00", "on-surface": "#1b1c1c", "secondary-fixed": "#b8f0c3", "background": "#fcf9f8", "tertiary-fixed": "#ffddb6", "outline-variant": "#dec0b5", "secondary": "#366945", "warning": "#E9A23B", "primary": "#a23f09", "error-container": "#ffdad6", "surface": "#FFFFFF", "primary-fixed-dim": "#ffb597", "on-tertiary-fixed": "#2a1800", "on-primary": "#ffffff", "surface-variant": "#e4e2e1", "on-background": "#1b1c1c", "secondary-fixed-dim": "#9dd3a8", "on-secondary": "#ffffff", "tertiary": "#845400", "tertiary-container": "#d4902a", "background-warm": "#FFF5EB", "text-secondary": "#777777", "inverse-on-surface": "#f3f0ef", "border-subtle": "#EAE3DC", "on-tertiary": "#ffffff", "surface-container": "#f0eded", "on-secondary-fixed": "#00210d", "surface-bright": "#fcf9f8", "on-primary-container": "#602100", "surface-container-lowest": "#ffffff", "secondary-light": "#E7F0E5", "on-surface-variant": "#57423a", "primary-fixed": "#ffdbcd", "error": "#D9534F", "on-primary-fixed": "#360f00", "on-secondary-fixed-variant": "#1d502f", "primary-dark": "#DC6334", "tertiary-fixed-dim": "#ffb959", "outline": "#8a7268", "inverse-primary": "#ffb597", "secondary-container": "#b5edc0", "on-primary-fixed-variant": "#7d2d00", "on-tertiary-container": "#4c2f00", "surface-dim": "#dcd9d9", "primary-container": "#f47c45", "success": "#36865A", "surface-tint": "#a23f09", "on-error": "#ffffff", "surface-container-high": "#eae7e7", "on-error-container": "#93000a", "on-secondary-container": "#3a6d49", "surface-container-low": "#f6f3f2", "text-primary": "#242424", "inverse-surface": "#303030" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin": "1rem", "gutter": "1rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "space-md": "1rem", "space-xl": "2rem", "space-lg": "1.5rem" }, "fontFamily": { "label-lg": ["Inter"], "title-lg": ["Inter"], "headline-lg": ["Inter"], "display-lg": ["Inter"], "caption": ["Inter"], "body-md": ["Inter"], "body-lg": ["Inter"], "label-md": ["Inter"], "title-md": ["Inter"], "display-md": ["Inter"] }, "fontSize": { "label-lg": ["14px", { "lineHeight": "18px", "fontWeight": "600" }], "title-lg": ["20px", { "lineHeight": "26px", "fontWeight": "600" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "caption": ["11px", { "lineHeight": "14px", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "500" }], "title-md": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "display-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }] } } } };</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;font-family:'Inter',sans-serif;}body{overscroll-behavior:none;background-color:#FFF5EB;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-background-warm text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-xs"><button aria-label="Quay lại" class="w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors text-on-surface" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><h1 class="font-title-lg text-title-lg text-on-surface font-semibold tracking-tight">Thông Báo</h1></div><div class="flex items-center gap-space-xs"><button aria-label="Đánh dấu đã đọc tất cả" class="w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container-high text-on-surface-variant transition-colors" title="Đã đọc tất cả"><span class="material-symbols-outlined text-[22px]">done_all</span></button><button aria-label="Cài đặt thông báo" class="w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container-high text-on-surface-variant transition-colors" title="Cài đặt"><span class="material-symbols-outlined text-[22px]">settings</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-space-xs"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-background-warm min-h-screen"><div class="flex flex-col w-full pb-8">
+<!-- Status Quick Action Strip -->
+<div class="px-margin pt-space-sm pb-space-xs flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="inline-flex w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Bạn có <strong class="text-primary font-semibold">4 thông báo mới</strong> chưa đọc</span>
+</div>
+<button class="font-label-md text-label-md text-primary font-semibold hover:text-primary-dark active:scale-95 transition-all py-1 px-2 rounded-lg hover:bg-primary-fixed/20 flex items-center gap-1" id="mark-all-read-btn">
+<span class="material-symbols-outlined text-[16px]">done_all</span>
+<span>Đọc tất cả</span>
+</button>
+</div>
+<!-- Horizontal Filter Tabs -->
+<div class="relative w-full overflow-x-auto no-scrollbar py-space-xs px-margin flex items-center gap-2">
+<!-- Tab 1: All (Active) -->
+<button class="filter-tab active flex-shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-primary-container text-on-primary shadow-sm transition-transform active:scale-95">
+<span class="font-label-md text-label-md font-semibold">Tất cả</span>
+<span class="w-5 h-5 rounded-full bg-surface text-primary font-caption text-caption flex items-center justify-center font-bold">4</span>
+</button>
+<!-- Tab 2: AI Assistant & Pantry -->
+<button class="filter-tab flex-shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-surface text-on-surface shadow-sm hover:bg-surface-container-low transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">kitchen</span>
+<span class="font-label-md text-label-md">Trợ lý AI &amp; Tủ lạnh</span>
+<span class="w-2 h-2 rounded-full bg-error animate-ping"></span>
+</button>
+<!-- Tab 3: Community & Cooksnap -->
+<button class="filter-tab flex-shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-surface text-on-surface shadow-sm hover:bg-surface-container-low transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[16px] text-secondary" style="font-variation-settings: 'FILL' 1;">restaurant_menu</span>
+<span class="font-label-md text-label-md">Cộng đồng &amp; Cooksnap</span>
+</button>
+<!-- Tab 4: System & Gamification -->
+<button class="filter-tab flex-shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-surface text-on-surface shadow-sm hover:bg-surface-container-low transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[16px] text-tertiary-container" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+<span class="font-label-md text-label-md">Thử thách &amp; Quà</span>
+</button>
+</div>
+<!-- Main Notification Feed -->
+<div class="flex flex-col gap-space-md px-margin mt-space-sm">
+<!-- SECTION 1: HÔM NAY -->
+<div class="flex flex-col gap-2.5">
+<div class="flex items-center justify-between pt-1">
+<h2 class="font-title-md text-title-md text-on-surface font-semibold flex items-center gap-1.5">
+<span>Hôm nay</span>
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+</h2>
+<span class="font-caption text-caption text-on-surface-variant font-medium">3 mới</span>
+</div>
+<!-- Notification 1: Urgent Fridge Alert (Unread) -->
+<div class="notification-item group relative bg-surface rounded-xl p-space-md shadow-sm hover:shadow-md transition-all overflow-hidden" data-category="pantry">
+<!-- Unread Visual Accent Glow -->
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-primary-container"></div>
+<div class="flex items-start gap-3">
+<!-- Icon Indicator -->
+<div class="relative flex-shrink-0">
+<div class="w-11 h-11 rounded-xl bg-tertiary-fixed flex items-center justify-center text-primary-dark">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">warning</span>
+</div>
+<span class="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center ring-2 ring-surface">
+<span class="material-symbols-outlined text-[12px]">kitchen</span>
+</span>
+</div>
+<!-- Body Content -->
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<span class="font-label-md text-label-md text-primary font-bold tracking-tight">AI &amp; Tủ lạnh • Khẩn cấp</span>
+<span class="font-caption text-caption text-text-secondary whitespace-nowrap">15 phút trước</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold mt-0.5 leading-snug">
+              Cảnh báo nguyên liệu: 3 quả cà chua &amp; thịt xay sắp hết hạn!
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              BếpAI gợi ý bạn nên nấu ngay món <strong class="text-on-surface font-semibold">Đậu sốt cà chua thịt băm</strong> hoặc <strong class="text-on-surface font-semibold">Canh cà chua trứng</strong> trước tối nay để tránh lãng phí.
+            </p>
+<!-- Quick Actions -->
+<div class="flex flex-wrap items-center gap-2 mt-3">
+<button class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md font-semibold hover:bg-primary-dark active:scale-95 transition-all shadow-sm">
+<span class="material-symbols-outlined text-[16px]">auto_awesome</span>
+<span>Nấu ngay với AI</span>
+</button>
+<button class="inline-flex items-center px-3 py-2 rounded-lg bg-surface-container text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high active:scale-95 transition-all">
+<span>Bỏ qua</span>
+</button>
+</div>
+</div>
+<!-- Action Dots Menu -->
+<button aria-label="Tùy chọn" class="text-text-secondary hover:text-on-surface p-1 rounded-full hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Notification 2: Cooksnap Praise (Unread) -->
+<div class="notification-item group relative bg-surface rounded-xl p-space-md shadow-sm hover:shadow-md transition-all overflow-hidden" data-category="community">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-primary-container"></div>
+<div class="flex items-start gap-3">
+<!-- Avatar + Mini Badge -->
+<div class="relative flex-shrink-0">
+<img class="w-11 h-11 rounded-full object-cover shadow-sm" data-alt="Chân dung cận cảnh một nam đầu bếp gia đình trẻ tuổi người Việt Nam đang cười thân thiện trong gian bếp ấm cúng ngập tràn ánh nắng tự nhiên, phong cách chụp chân dung ấm áp, tự nhiên." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWl7I27ZsxruMNEq9-L-GK_4dP5CVOSacEoTVlBhh1IupvvAWZBX7RgsTRNgEOWwneiVBc_pXIvqJwIn245Or3QRB7UXJqj6hzl253ry66wcYNctbBFVemsYpJ7nFMVYU4FNph9OuZSvvH1JnuCCaKe-FBYvgQEeFdMboBHPkZgxFrVnZtmoafmv8j0bEhFjXmEdaohRorsPCHH2woHPKQaxKKw5ARc_LKgH63JLcm"/>
+<span class="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-secondary text-on-secondary flex items-center justify-center ring-2 ring-surface">
+<span class="material-symbols-outlined text-[11px]" style="font-variation-settings: 'FILL' 1;">skillet</span>
+</span>
+</div>
+<!-- Body Content -->
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<span class="font-label-md text-label-md text-secondary font-bold tracking-tight">Cộng đồng • Cooksnap mới</span>
+<span class="font-caption text-caption text-text-secondary whitespace-nowrap">1 giờ trước</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold mt-0.5 leading-snug">
+<span class="text-primary font-bold">Chef Minh Hoàng</span> đã thử nấu món của bạn!
+            </h3>
+<div class="mt-2 bg-surface-container-low p-2.5 rounded-lg flex items-center gap-3">
+<img class="w-14 h-14 rounded-lg object-cover flex-shrink-0 shadow-sm" data-alt="Cận cảnh đĩa thịt ba chỉ cháy cạnh với cà rốt xào vàng giòn óng ánh, phủ lớp hành lá xắt nhỏ, rắc hạt tiêu thơm lừng đặt trên đĩa sứ trắng, phong cách ẩm thực Việt Nam gia đình ấm áp." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAl9cycjju2uWVRDQEZBeBTHlOmqXhWpns5KVq_USjS59H0zFk9A_Ammo-zwfjwxkZ8T-bhstp4n3TJXrfuA3QAtmXsoXbZtFOKHLAvb0zA9mpMH0avR7c5jQHcp_yWcHNFFN7-datsHM3yPfs4Pj0nFtK7Mlsnwk9iQZyskrPq5tY7Qu6VPWqRP0vfKpuo_hkH6P1PIXTbqaSpF6GaV-J7128prlZlPxzMQfVt59cW"/>
+<p class="font-body-md text-body-md text-on-surface-variant italic line-clamp-2">
+                "Công thức kho giòn rụm rất chuẩn vị, cả nhà mình ai cũng tấm tắc khen ngon!"
+              </p>
+</div>
+<!-- Quick Action Buttons -->
+<div class="flex flex-wrap items-center gap-2 mt-3">
+<button class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-secondary-light text-secondary font-label-md text-label-md font-semibold hover:bg-secondary-container active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span>Xem Cooksnap</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[16px] text-error" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span>Thả tim</span>
+</button>
+</div>
+</div>
+<!-- Action Menu -->
+<button aria-label="Tùy chọn" class="text-text-secondary hover:text-on-surface p-1 rounded-full hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Notification 3: Cooking Routine Assistant (Unread) -->
+<div class="notification-item group relative bg-surface rounded-xl p-space-md shadow-sm hover:shadow-md transition-all overflow-hidden" data-category="routine">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-primary-container"></div>
+<div class="flex items-start gap-3">
+<!-- Icon Routine -->
+<div class="relative flex-shrink-0">
+<div class="w-11 h-11 rounded-xl bg-secondary-light flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">soup_kitchen</span>
+</div>
+<span class="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-secondary text-on-secondary flex items-center justify-center ring-2 ring-surface">
+<span class="material-symbols-outlined text-[11px]">schedule</span>
+</span>
+</div>
+<!-- Body Content -->
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<span class="font-label-md text-label-md text-secondary font-bold tracking-tight">Trợ lý • Bữa tối gia đình</span>
+<span class="font-caption text-caption text-text-secondary whitespace-nowrap">3 giờ trước</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold mt-0.5 leading-snug">
+              🔔 Đã đến giờ chuẩn bị bữa tối ấm cúng!
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              Tủ lạnh sẵn có <strong class="text-on-surface font-medium">thịt ba chỉ</strong> và <strong class="text-on-surface font-medium">rau muống</strong>. Bạn có muốn BếpAI tạo nhanh thực đơn 2 món trong 25 phút?
+            </p>
+<!-- Quick Action -->
+<div class="flex items-center gap-2 mt-3">
+<button class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md font-semibold hover:bg-primary-dark active:scale-95 transition-all shadow-sm">
+<span class="material-symbols-outlined text-[16px]">menu_book</span>
+<span>Gợi ý mâm cơm tối</span>
+</button>
+</div>
+</div>
+<!-- Action Menu -->
+<button aria-label="Tùy chọn" class="text-text-secondary hover:text-on-surface p-1 rounded-full hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+<!-- SECTION 2: HÔM QUA -->
+<div class="flex flex-col gap-2.5 mt-2">
+<div class="flex items-center justify-between pt-1">
+<h2 class="font-title-md text-title-md text-on-surface font-semibold">Hôm qua</h2>
+<span class="font-caption text-caption text-text-secondary font-medium">Đã xem hết</span>
+</div>
+<!-- Notification 4: Gamification Badge Unlock (Read) -->
+<div class="notification-item group relative bg-surface/80 rounded-xl p-space-md shadow-sm transition-all" data-category="gamification">
+<div class="flex items-start gap-3">
+<!-- Achievement Badge -->
+<div class="relative flex-shrink-0">
+<div class="w-11 h-11 rounded-xl bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+</div>
+</div>
+<!-- Body Content -->
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<span class="font-label-md text-label-md text-tertiary font-bold tracking-tight">Thành tựu • Huy hiệu mới</span>
+<span class="font-caption text-caption text-text-secondary whitespace-nowrap">18:30</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold mt-0.5 leading-snug">
+              🎉 Bạn đã mở khóa: "Chuyên Gia Tủ Lạnh Lv.2"!
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              Bạn vừa hoàn thành 15 lần tận dụng triệt để thực phẩm sẵn có trong tủ lạnh, tiết kiệm hơn 450.000đ và giảm phát thải ẩm thực.
+            </p>
+<div class="flex items-center gap-2 mt-2.5">
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[16px] text-tertiary">military_tech</span>
+<span>Xem bộ sưu tập huy hiệu</span>
+</button>
+</div>
+</div>
+<button aria-label="Tùy chọn" class="text-text-secondary hover:text-on-surface p-1 rounded-full">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Notification 5: Recipe Save & Likes (Read) -->
+<div class="notification-item group relative bg-surface/80 rounded-xl p-space-md shadow-sm transition-all" data-category="community">
+<div class="flex items-start gap-3">
+<!-- Stacked Community Avatars -->
+<div class="relative flex-shrink-0 w-11 h-11">
+<img class="w-8 h-8 rounded-full object-cover absolute top-0 left-0 ring-2 ring-surface shadow-sm" data-alt="Chân dung phụ nữ Việt Nam trung niên ấm áp dịu dàng nụ cười rạng rỡ đội tạp dề nấu ăn gia đình, ánh sáng dịu nhẹ." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVIOeDVwvncJbNXydgUl1McGfDno8SK6NE25asX0ZfcQDWH2peTPvnd9KUljurgoM-XLN_vCqaic3_9eMi9roQYZVOGNOWqqECwSvzckJekDuKVZJ9Bp-bCszL7zsEulYVOvE59SVLd3OELNTcNXVSFXfrKKBmIXKikd_ZPmmt4vYEpv1PCEvwQ92vnj7cL4W55nzV_zQOTj2g7m5Wucc4OzsVynAPvPdZ_uD5Xmj1"/>
+<div class="w-7 h-7 rounded-full bg-secondary-light text-secondary font-caption text-caption font-bold flex items-center justify-center absolute bottom-0 right-0 ring-2 ring-surface">
+              +34
+            </div>
+</div>
+<!-- Body Content -->
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<span class="font-label-md text-label-md text-secondary font-bold tracking-tight">Cộng đồng • Yêu thích</span>
+<span class="font-caption text-caption text-text-secondary whitespace-nowrap">10:15</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+<strong class="text-on-surface font-semibold">Mẹ Bắp</strong> và <strong class="text-on-surface font-semibold">34 người khác</strong> đã lưu công thức <span class="text-primary font-medium">"Cá lóc kho tộ chuẩn vị Nam Bộ"</span> vào bộ sưu tập công thức gia đình.
+            </p>
+</div>
+<button aria-label="Tùy chọn" class="text-text-secondary hover:text-on-surface p-1 rounded-full">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+<!-- SECTION 3: TUẦN NÀY -->
+<div class="flex flex-col gap-2.5 mt-2">
+<div class="flex items-center justify-between pt-1">
+<h2 class="font-title-md text-title-md text-on-surface font-semibold">Tuần này</h2>
+<span class="font-caption text-caption text-text-secondary font-medium">3 ngày trước</span>
+</div>
+<!-- Notification 6: Weekly Cooking Challenge (Read) -->
+<div class="notification-item group relative bg-surface/80 rounded-xl p-space-md shadow-sm transition-all" data-category="gamification">
+<div class="flex items-start gap-3">
+<!-- Challenge Fire Icon -->
+<div class="relative flex-shrink-0">
+<div class="w-11 h-11 rounded-xl bg-primary-fixed flex items-center justify-center text-primary-dark">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+</div>
+</div>
+<!-- Body Content -->
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<span class="font-label-md text-label-md text-primary font-bold tracking-tight">Thử thách tuần #BuaCom20Phut</span>
+<span class="font-caption text-caption text-text-secondary whitespace-nowrap">3 ngày trước</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold mt-0.5 leading-snug">
+              Nấu bữa cơm ngon lành dưới 20 phút
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              Đăng món ăn của bạn kèm hashtag để nhận ngay <strong class="text-primary font-semibold">+500 điểm thưởng BếpAI</strong> và cơ hội lọt vào Top Bếp Trưởng Tuần!
+            </p>
+<div class="flex items-center gap-2 mt-2.5">
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[16px]">emoji_events</span>
+<span>Tham gia thử thách ngay</span>
+</button>
+</div>
+</div>
+<button aria-label="Tùy chọn" class="text-text-secondary hover:text-on-surface p-1 rounded-full">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Friendly Clean State Helper Banner -->
+<div class="mt-4 p-space-md rounded-xl bg-surface-container-low flex items-center justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-secondary-light text-secondary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">notifications_paused</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Tự động dọn dẹp thông báo</span>
+<span class="font-caption text-caption text-text-secondary">Thông báo cũ hơn 30 ngày sẽ được tự động lưu trữ</span>
+</div>
+</div>
+<button class="font-label-md text-label-md text-primary font-medium hover:underline flex-shrink-0">
+        Cài đặt
+      </button>
+</div>
+</div>
+</div>
+<script>
+  // Simple tab click filtering interaction
+  const tabs = document.querySelectorAll('.filter-tab');
+  const items = document.querySelectorAll('.notification-item');
+  const markReadBtn = document.getElementById('mark-all-read-btn');
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => {
+        t.classList.remove('bg-primary-container', 'text-on-primary');
+        t.classList.add('bg-surface', 'text-on-surface');
+      });
+      tab.classList.remove('bg-surface', 'text-on-surface');
+      tab.classList.add('bg-primary-container', 'text-on-primary');
+    });
+  });
+
+  // Mark all as read micro-interaction
+  if (markReadBtn) {
+    markReadBtn.addEventListener('click', () => {
+      const activePill = document.querySelectorAll('.bg-primary-container.w-1\\.5');
+      activePill.forEach(pill => pill.remove());
+      markReadBtn.innerHTML = '<span class="material-symbols-outlined text-[16px]">check</span><span>Đã dọn sạch</span>';
+      markReadBtn.classList.remove('text-primary');
+      markReadBtn.classList.add('text-secondary');
+    });
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(36,36,36,0.05)]" data-active-classes="text-primary font-semibold"><div class="h-20 px-space-xs flex items-center justify-around relative"><a class="flex flex-col items-center justify-center min-w-[56px] h-14 text-text-secondary hover:text-on-surface transition-colors" data-path="trang-chu" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-caption text-caption mt-1">Trang chủ</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-14 text-text-secondary hover:text-on-surface transition-colors" data-path="kham-pha" href="#"><span class="material-symbols-outlined text-[24px]">explore</span><span class="font-caption text-caption mt-1">Khám phá</span></a><div class="relative flex flex-col items-center justify-center -mt-6"><a aria-label="AI Bếp Scan" class="w-14 h-14 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-[0_6px_20px_rgba(244,124,69,0.35)] hover:bg-primary-dark transition-all transform active:scale-95" data-path="ai-bep" href="#"><span class="material-symbols-outlined text-[28px]">document_scanner</span></a><span class="font-caption text-caption font-medium text-primary mt-1">AI Bếp</span></div><a class="flex flex-col items-center justify-center min-w-[56px] h-14 text-text-secondary hover:text-on-surface transition-colors" data-path="da-luu" href="#"><span class="material-symbols-outlined text-[24px]">bookmark</span><span class="font-caption text-caption mt-1">Đã lưu</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-14 text-text-secondary hover:text-on-surface transition-colors" data-path="ca-nhan" href="#"><span class="material-symbols-outlined text-[24px]">person</span><span class="font-caption text-caption mt-1">Cá nhân</span></a></div></nav></body></html>

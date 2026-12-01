@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="cooking_mode_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#FFF5EB;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-container":"#f0eded","warning":"#E9A23B","surface-bright":"#fcf9f8","surface-container-highest":"#e4e2e1","on-tertiary-fixed-variant":"#643f00","on-primary-fixed":"#360f00","primary-container":"#f47c45","background-warm":"#FFF5EB","tertiary":"#845400","on-error":"#ffffff","primary-fixed-dim":"#ffb597","surface-variant":"#e4e2e1","surface":"#FFFFFF","on-surface-variant":"#57423a","on-secondary-fixed":"#00210d","border-subtle":"#EAE3DC","on-background":"#1b1c1c","surface-tint":"#a23f09","background":"#fcf9f8","on-tertiary-fixed":"#2a1800","secondary-fixed-dim":"#9dd3a8","primary-fixed":"#ffdbcd","on-primary-container":"#602100","on-primary":"#ffffff","secondary-light":"#E7F0E5","primary":"#a23f09","surface-dim":"#dcd9d9","on-tertiary":"#ffffff","on-secondary-fixed-variant":"#1d502f","inverse-primary":"#ffb597","text-secondary":"#777777","secondary":"#366945","on-secondary":"#ffffff","inverse-surface":"#303030","on-tertiary-container":"#4c2f00","outline":"#8a7268","on-secondary-container":"#3a6d49","success":"#36865A","secondary-container":"#b5edc0","on-error-container":"#93000a","tertiary-fixed":"#ffddb6","secondary-fixed":"#b8f0c3","tertiary-container":"#d4902a","surface-container-low":"#f6f3f2","text-primary":"#242424","error-container":"#ffdad6","outline-variant":"#dec0b5","surface-container-lowest":"#ffffff","inverse-on-surface":"#f3f0ef","surface-container-high":"#eae7e7","on-surface":"#1b1c1c","error":"#D9534F","primary-dark":"#DC6334","on-primary-fixed-variant":"#7d2d00","tertiary-fixed-dim":"#ffb959"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"gutter":"1rem","margin":"1rem","space-xs":"0.25rem","space-md":"1rem","space-sm":"0.5rem","space-lg":"1.5rem","space-xl":"2rem"},fontFamily:{"display-md":["Inter"],"title-md":["Inter"],"headline-lg":["Inter"],"label-lg":["Inter"],"body-md":["Inter"],"label-md":["Inter"],"body-lg":["Inter"],"caption":["Inter"],"display-lg":["Inter"],"title-lg":["Inter"]},fontSize:{"display-md":["28px",{lineHeight:"36px",letterSpacing:"-0.01em",fontWeight:"700"}],"title-md":["18px",{lineHeight:"24px",fontWeight:"600"}],"headline-lg":["24px",{lineHeight:"32px",letterSpacing:"-0.01em",fontWeight:"600"}],"label-lg":["14px",{lineHeight:"18px",fontWeight:"600"}],"body-md":["14px",{lineHeight:"20px",fontWeight:"400"}],"label-md":["12px",{lineHeight:"16px",fontWeight:"500"}],"body-lg":["16px",{lineHeight:"24px",fontWeight:"400"}],"caption":["11px",{lineHeight:"14px",fontWeight:"400"}],"display-lg":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"700"}],"title-lg":["20px",{lineHeight:"26px",fontWeight:"600"}]}}}}</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-background-warm text-text-primary flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><button aria-label="Thoát chế độ nấu" class="w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container-low transition-colors text-text-primary" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">close</span></button><div class="flex flex-col"><span class="font-label-md text-label-md text-primary-container font-semibold">ĐANG NẤU</span><h1 class="font-title-md text-title-md text-text-primary leading-tight">Chế Độ Nấu Trực Tiếp</h1></div></div><div class="flex items-center gap-space-xs"><button aria-label="Giữ màn hình sáng" class="h-9 px-space-sm rounded-full bg-secondary-light text-secondary flex items-center gap-1 font-label-md text-label-md shadow-xs"><span class="material-symbols-outlined text-[18px]">stay_current_portrait</span><span class="hidden sm:inline">Sáng</span></button><img alt="Profile" class="w-8 h-8 rounded-full object-cover ml-1" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClytjR2UkkEkl243Qs9ENnErd3zdf6IqsbUo0aXFssk-UoPDn5-KeCR8vwUS1LFyLV-5UZ5mJv3vxr8T9Nca5BmYkWdh4BaKqgIdHGs6nMu4nG14r5eKdged-S40eDL6Ov9xfB42lYdLpA74QsfCFEbt6JZDpfBWzbRtLLQpu4CEC3LvCGf5y18SVQwMVxx5hjfIgNiWkXDCx2CBfMfl-1JPrE56SilQB54PKxQxSp"/></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-24 bg-background-warm"><div class="flex flex-col w-full">
+<!-- Progress & Context Ribbon -->
+<div class="px-margin pt-space-xs pb-space-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-text-secondary font-label-md text-label-md">
+<span class="flex items-center gap-1 font-semibold text-primary">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+        Bước 2 trên 3
+      </span>
+<span class="text-text-secondary">Ước tính còn 11 phút</span>
+</div>
+<!-- Segmented Modern Progress Bar -->
+<div class="w-full flex items-center gap-1.5 h-2">
+<div class="flex-1 h-full rounded-full bg-secondary"></div>
+<div class="flex-1 h-full rounded-full bg-primary-container relative overflow-hidden">
+<div class="absolute inset-0 bg-white/20 animate-pulse"></div>
+</div>
+<div class="flex-1 h-full rounded-full bg-surface-container-highest"></div>
+</div>
+</div>
+<!-- Main Step Visual & Cooking Focus Area -->
+<div class="px-margin flex flex-col gap-space-md">
+<!-- Step Visual Card -->
+<div class="w-full rounded-2xl overflow-hidden bg-surface shadow-sm relative">
+<div class="relative w-full h-56 bg-surface-container-low">
+<img class="w-full h-full object-cover" data-alt="Close-up of crispy pork belly slices sizzling in a hot wok, caramelizing to golden perfection with chopped garlic, sliced carrots, green scallions, appetizing cooking steam rising in a warm kitchen setting, warm morning light, cinematic culinary photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBATZTb8eEPp3Ainp7RS05vm6AwT04xNi9FUJZWSrGFuLzdmibxVENglb6Oo31C-imTCAJfNbBnox2bnE6kI-U8Ap7fnByhZpaIOKEA1vRjrR2so2dgJpG2JK0WbwupPg77xyJ9pYQ9hjMbeRXS0b0uF-0AaxogZPRuKpkwC31maGmXG2imurTSckrVeBdvriU68lUcsB7Z_Ki7XeJhDbLtNq8gTXkt3Cwra65CJiAQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+<!-- Current Step Badge -->
+<div class="absolute top-space-sm left-space-sm">
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-primary-container text-on-primary font-label-md text-label-md shadow-md">
+<span class="material-symbols-outlined text-[16px]">skillet</span>
+            BƯỚC 2: CHÁY CẠNH THỊT
+          </span>
+</div>
+<!-- Voice Assistant Floating Audio Action -->
+<button aria-label="Đọc hướng dẫn bằng giọng nói" class="absolute top-space-sm right-space-sm h-9 px-3 rounded-full bg-surface/90 text-text-primary backdrop-blur-md font-label-md text-label-md flex items-center gap-1.5 shadow-md active:scale-95 transition-all" id="voiceBtn" onclick="toggleVoiceAssistant()">
+<span class="material-symbols-outlined text-primary-container text-[18px]" id="voiceIcon">volume_up</span>
+<span class="font-medium" id="voiceLabel">Đọc bước</span>
+</button>
+<!-- Live Status Overlay Pill -->
+<div class="absolute bottom-space-sm left-space-sm right-space-sm flex items-center justify-between text-white">
+<span class="flex items-center gap-1.5 font-label-md text-label-md bg-black/40 backdrop-blur-sm px-2.5 py-1 rounded-lg">
+<span class="material-symbols-outlined text-warning text-[16px]">local_fire_department</span>
+            Lửa vừa (Medium Heat)
+          </span>
+<span class="flex items-center gap-1 font-label-md text-label-md bg-black/40 backdrop-blur-sm px-2.5 py-1 rounded-lg">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+            6 - 7 phút
+          </span>
+</div>
+</div>
+<!-- Main Step Instruction: High readability at arm's length (Kitchen Counter) -->
+<div class="p-space-md bg-surface flex flex-col gap-space-xs">
+<h2 class="font-title-lg text-title-lg text-text-primary font-bold">
+          Cháy cạnh thịt ba chỉ tươm mỡ
+        </h2>
+<p class="font-body-lg text-body-lg text-text-primary leading-relaxed">
+          Cho <strong class="text-primary font-semibold">1 thìa dầu ăn</strong> và <strong class="text-primary font-semibold">tỏi băm</strong> vào chảo phi thơm. Trút toàn bộ thịt ba chỉ đã thái mỏng vào đảo đều trên lửa vừa trong 6–7 phút cho đến khi các cạnh thịt xém vàng ruộm và tươm bớt mỡ ngậy.
+        </p>
+</div>
+</div>
+<!-- Smart Interactive Kitchen Timer Section -->
+<div class="w-full rounded-2xl bg-surface p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-xl bg-secondary-light flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">timer</span>
+</div>
+<span class="font-label-lg text-label-lg text-text-primary font-semibold">Hẹn giờ cháy cạnh</span>
+</div>
+<span class="font-label-md text-label-md px-2 py-0.5 rounded-full bg-secondary-light text-secondary font-medium" id="timerStatus">
+          Đang chạy
+        </span>
+</div>
+<!-- Big Digital Clock & Quick Controls -->
+<div class="flex flex-col sm:flex-row items-center justify-between gap-space-md py-space-xs bg-surface-container-low rounded-xl px-space-md">
+<!-- Giant Time Display -->
+<div class="flex items-baseline gap-1">
+<span class="font-display-lg text-display-lg text-text-primary tracking-tight font-bold" id="timerMinutes">06</span>
+<span class="font-display-lg text-display-lg text-primary animate-pulse font-bold">:</span>
+<span class="font-display-lg text-display-lg text-text-primary tracking-tight font-bold" id="timerSeconds">30</span>
+<span class="font-caption text-caption text-text-secondary ml-1 uppercase">phút còn lại</span>
+</div>
+<!-- Increment Buttons & Play/Pause -->
+<div class="flex items-center gap-space-xs w-full sm:w-auto justify-end">
+<button class="h-10 px-3 rounded-lg bg-surface text-text-primary font-label-md text-label-md active:bg-surface-container-highest transition-colors shadow-xs" onclick="addTimer(30)">
+            +30s
+          </button>
+<button class="h-10 px-3 rounded-lg bg-surface text-text-primary font-label-md text-label-md active:bg-surface-container-highest transition-colors shadow-xs" onclick="addTimer(60)">
+            +1p
+          </button>
+<button aria-label="Bật hoặc dừng hẹn giờ" class="h-10 px-4 rounded-lg bg-secondary text-on-secondary font-label-md text-label-md flex items-center gap-1 active:bg-secondary-container active:text-on-secondary-container transition-all shadow-xs" id="toggleTimerBtn" onclick="toggleTimer()">
+<span class="material-symbols-outlined text-[18px]" id="toggleTimerIcon">pause</span>
+<span id="toggleTimerLabel">Tạm dừng</span>
+</button>
+</div>
+</div>
+<!-- Micro Visual Progress Line for current Timer -->
+<div class="w-full bg-surface-container rounded-full h-1.5 overflow-hidden">
+<div class="bg-secondary h-full rounded-full transition-all duration-1000" id="timerProgressBar" style="width: 72%;"></div>
+</div>
+</div>
+<!-- Contextual Ingredients Required for Step 2 -->
+<div class="w-full rounded-2xl bg-surface p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<h3 class="font-label-lg text-label-lg text-text-primary font-semibold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[20px]">restaurant_menu</span>
+          Nguyên liệu cho Bước 2
+        </h3>
+<span class="font-caption text-caption text-text-secondary">Chạm để đánh dấu đã cho vào</span>
+</div>
+<!-- Quick Checklist Chips for Messy Hands -->
+<div class="flex flex-col gap-2">
+<label class="flex items-center justify-between p-3 rounded-xl bg-surface-container-low cursor-pointer active:bg-surface-container transition-colors select-none">
+<div class="flex items-center gap-3">
+<input checked="" class="w-5 h-5 rounded text-primary-container focus:ring-0 accent-primary-container cursor-pointer" type="checkbox"/>
+<span class="font-label-lg text-label-lg text-text-primary font-medium">350g Thịt ba chỉ thái mỏng</span>
+</div>
+<span class="font-label-md text-label-md text-secondary font-semibold bg-secondary-light px-2.5 py-0.5 rounded-full">Sẵn sàng</span>
+</label>
+<label class="flex items-center justify-between p-3 rounded-xl bg-surface-container-low cursor-pointer active:bg-surface-container transition-colors select-none">
+<div class="flex items-center gap-3">
+<input checked="" class="w-5 h-5 rounded text-primary-container focus:ring-0 accent-primary-container cursor-pointer" type="checkbox"/>
+<span class="font-label-lg text-label-lg text-text-primary font-medium">2 tép Tỏi băm đập dập</span>
+</div>
+<span class="font-label-md text-label-md text-secondary font-semibold bg-secondary-light px-2.5 py-0.5 rounded-full">Đã phi thơm</span>
+</label>
+<label class="flex items-center justify-between p-3 rounded-xl bg-surface-container-low cursor-pointer active:bg-surface-container transition-colors select-none">
+<div class="flex items-center gap-3">
+<input checked="" class="w-5 h-5 rounded text-primary-container focus:ring-0 accent-primary-container cursor-pointer" type="checkbox"/>
+<span class="font-label-lg text-label-lg text-text-primary font-medium">1 thìa canh Dầu ăn</span>
+</div>
+<span class="font-label-md text-label-md text-text-secondary bg-surface-container px-2.5 py-0.5 rounded-full">Trong chảo</span>
+</label>
+</div>
+</div>
+<!-- BếpAI Smart Chef Advice Card -->
+<div class="w-full rounded-2xl bg-tertiary-fixed/30 p-space-md shadow-xs flex items-start gap-space-sm mb-space-sm">
+<div class="w-9 h-9 rounded-xl bg-tertiary text-on-tertiary flex items-center justify-center shrink-0 shadow-xs">
+<span class="material-symbols-outlined text-[20px]">lightbulb</span>
+</div>
+<div class="flex flex-col gap-1 min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-lg text-label-lg font-bold text-on-tertiary-fixed">Mẹo BếpAI Thông Minh</span>
+<span class="text-caption font-caption text-tertiary font-semibold uppercase bg-tertiary-fixed px-1.5 py-0.2 rounded">Bí quyết</span>
+</div>
+<p class="font-body-md text-body-md text-on-tertiary-fixed-variant leading-snug">
+          Đừng để lửa quá lớn kẻo tỏi bị cháy đen và có vị đắng. Nếu miếng thịt tiết ra quá nhiều mỡ, bạn hãy dùng muôi chắt bớt khoảng 2 thìa mỡ ra chén nhỏ trước khi thả cà rốt vào bước tiếp theo để món ăn thanh nhẹ, giòn ngon!
+        </p>
+</div>
+</div>
+</div>
+<!-- Embedded Client Micro-Interactions -->
+<script>
+    let remainingSeconds = 390; // 6 mins 30 secs
+    const totalStepDuration = 420; // 7 minutes
+    let isRunning = true;
+    let timerInterval = null;
+
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return {
+        minutes: String(m).padStart(2, '0'),
+        seconds: String(s).padStart(2, '0')
+      };
+    }
+
+    function updateTimerUI() {
+      const formatted = formatTime(remainingSeconds);
+      const minEl = document.getElementById('timerMinutes');
+      const secEl = document.getElementById('timerSeconds');
+      const progEl = document.getElementById('timerProgressBar');
+
+      if (minEl && secEl) {
+        minEl.textContent = formatted.minutes;
+        secEl.textContent = formatted.seconds;
+      }
+      if (progEl) {
+        const pct = Math.max(0, Math.min(100, ((totalStepDuration - remainingSeconds) / totalStepDuration) * 100));
+        progEl.style.width = pct + '%';
+      }
+    }
+
+    function startTimerLoop() {
+      if (timerInterval) clearInterval(timerInterval);
+      timerInterval = setInterval(() => {
+        if (remainingSeconds > 0) {
+          remainingSeconds--;
+          updateTimerUI();
+        } else {
+          clearInterval(timerInterval);
+          isRunning = false;
+          const statusEl = document.getElementById('timerStatus');
+          if (statusEl) {
+            statusEl.textContent = 'Đã hoàn thành!';
+            statusEl.className = 'font-label-md text-label-md px-2 py-0.5 rounded-full bg-primary text-on-primary font-medium animate-bounce';
+          }
+        }
+      }, 1000);
+    }
+
+    function toggleTimer() {
+      isRunning = !isRunning;
+      const label = document.getElementById('toggleTimerLabel');
+      const icon = document.getElementById('toggleTimerIcon');
+      const statusEl = document.getElementById('timerStatus');
+
+      if (isRunning) {
+        startTimerLoop();
+        if (label) label.textContent = 'Tạm dừng';
+        if (icon) icon.textContent = 'pause';
+        if (statusEl) {
+          statusEl.textContent = 'Đang chạy';
+          statusEl.className = 'font-label-md text-label-md px-2 py-0.5 rounded-full bg-secondary-light text-secondary font-medium';
+        }
+      } else {
+        clearInterval(timerInterval);
+        if (label) label.textContent = 'Tiếp tục';
+        if (icon) icon.textContent = 'play_arrow';
+        if (statusEl) {
+          statusEl.textContent = 'Tạm dừng';
+          statusEl.className = 'font-label-md text-label-md px-2 py-0.5 rounded-full bg-surface-container text-text-secondary font-medium';
+        }
+      }
+    }
+
+    function addTimer(secs) {
+      remainingSeconds += secs;
+      updateTimerUI();
+    }
+
+    let isSpeaking = false;
+    function toggleVoiceAssistant() {
+      isSpeaking = !isSpeaking;
+      const btn = document.getElementById('voiceBtn');
+      const icon = document.getElementById('voiceIcon');
+      const label = document.getElementById('voiceLabel');
+
+      if (isSpeaking) {
+        if (btn) btn.className = 'absolute top-space-sm right-space-sm h-9 px-3 rounded-full bg-primary-container text-on-primary backdrop-blur-md font-label-md text-label-md flex items-center gap-1.5 shadow-md active:scale-95 transition-all';
+        if (icon) {
+          icon.className = 'material-symbols-outlined text-[18px] animate-pulse';
+          icon.textContent = 'graphic_eq';
+        }
+        if (label) label.textContent = 'Đang đọc...';
+      } else {
+        if (btn) btn.className = 'absolute top-space-sm right-space-sm h-9 px-3 rounded-full bg-surface/90 text-text-primary backdrop-blur-md font-label-md text-label-md flex items-center gap-1.5 shadow-md active:scale-95 transition-all';
+        if (icon) {
+          icon.className = 'material-symbols-outlined text-primary-container text-[18px]';
+          icon.textContent = 'volume_up';
+        }
+        if (label) label.textContent = 'Đọc bước';
+      }
+    }
+
+    // Auto initialize timer
+    startTimerLoop();
+  </script>
+</div></main><div class="fixed bottom-0 w-full z-50 pb-safe bg-surface/95 backdrop-blur-xl shadow-[0_-4px_20px_rgba(36,36,36,0.08)]"><div class="h-20 px-margin flex items-center justify-between gap-space-sm"><button class="h-[48px] px-space-md rounded-xl bg-surface-container-low text-text-primary font-label-md text-label-md flex items-center justify-center gap-1 min-w-[96px] active:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[20px]">arrow_back</span><span>Bước trước</span></button><button class="h-[48px] px-space-md rounded-xl bg-secondary-light text-secondary font-label-md text-label-md flex items-center justify-center gap-1 min-w-[88px] active:bg-secondary-container transition-colors"><span class="material-symbols-outlined text-[20px]">timer</span><span>Hẹn giờ</span></button><button class="flex-1 h-[48px] px-space-md rounded-xl bg-primary-container text-on-primary font-label-md text-label-md flex items-center justify-center gap-1 shadow-sm active:bg-primary-dark transition-all"><span>Bước tiếp theo</span><span class="material-symbols-outlined text-[20px]">arrow_forward</span></button></div></div></body></html>

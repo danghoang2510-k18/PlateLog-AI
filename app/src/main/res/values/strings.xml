@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BếpAI</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_explore">Khám phá</string>
+    <string name="nav_ai_scan">AI Bếp</string>
+    <string name="nav_saved">Đã lưu</string>
+    <string name="nav_profile">Cá nhân</string>
+
+    <!-- Auth Screen -->
+    <string name="auth_title">Trợ lý BếpAI thông minh</string>
+    <string name="auth_subtitle">Quét nguyên liệu trong tủ lạnh bằng AI, gợi ý món Việt ngon và nấu ăn từng bước thật dễ dàng.</string>
+    <string name="auth_google_cta">Đăng nhập với Google</string>
+    <string name="auth_account_cta">Đăng nhập bằng tài khoản</string>
+    <string name="login_title">Chào mừng trở lại!</string>
+    <string name="login_subtitle">Đăng nhập để khám phá trọn vẹn căn bếp BếpAI của bạn.</string>
+    <string name="login_username_label">Tên đăng nhập</string>
+    <string name="login_password_label">Mật khẩu</string>
+    <string name="login_submit">Đăng nhập</string>
+    <string name="login_demo_hint">Tài khoản dùng thử: admin / admin</string>
+    <string name="login_invalid_credentials">Tên đăng nhập hoặc mật khẩu chưa đúng.</string>
+    <string name="login_empty_fields">Vui lòng nhập tên đăng nhập và mật khẩu.</string>
+    <string name="login_demo_session_message">Đã đăng nhập chế độ dùng thử. Dữ liệu tài khoản chưa kết nối API.</string>
+    <string name="auth_benefit_1">Nhận diện nguyên liệu tức thì bằng Camera AI</string>
+    <string name="auth_benefit_2">Đồng bộ công thức, bộ sưu tập &amp; danh sách đi chợ</string>
+    <string name="auth_benefit_3">Chế độ nấu trực tiếp đọc bước &amp; hẹn giờ thông minh</string>
+
+    <!-- Home -->
+    <string name="home_greeting_sub">Hôm nay nhà mình ăn gì?</string>
+    <string name="home_search_hint">Tìm món ăn, nguyên liệu, mẹo bếp...</string>
+    <string name="home_hero_badge">TRỢ LÝ AI THÔNG MINH</string>
+    <string name="home_hero_title">Chụp ảnh tủ lạnh,\ngợi ý món ngon ngay!</string>
+    <string name="home_hero_subtitle">Tiết kiệm thời gian nghĩ món và chống lãng phí thực phẩm</string>
+    <string name="home_hero_cta">Quét nguyên liệu</string>
+    <string name="home_featured_title">Món ngon hôm nay</string>
+    <string name="home_see_all">Xem tất cả</string>
+    <string name="home_pantry_title">Khám phá theo tủ lạnh của bạn</string>
+    <string name="home_cooksnap_title">Cooksnap nổi bật từ cộng đồng</string>
+
+    <!-- AI Scan -->
+    <string name="ai_scan_title">AI Bếp Thông Minh</string>
+    <string name="ai_scan_subtitle">Chụp hoặc chọn ảnh tủ lạnh, rổ rau, khay thịt để BếpAI nhận diện tự động</string>
+    <string name="ai_scan_take_photo">Chụp ảnh tủ lạnh</string>
+    <string name="ai_scan_pick_gallery">Chọn ảnh từ thư viện</string>
+    <string name="ai_scan_manual_hint">Nhập thêm nguyên liệu (vd: Ức gà, Đậu hũ)</string>
+    <string name="ai_scan_add_btn">Thêm</string>
+    <string name="ai_scan_find_recipes">Xác nhận &amp; Tìm món ăn</string>
+
+    <!-- Confirm Ingredients -->
+    <string name="confirm_title">Xác nhận nguyên liệu</string>
+    <string name="confirm_banner">BếpAI đã tổng hợp nguyên liệu trong bếp của bạn</string>
+    <string name="confirm_spices_title">Gia vị cơ bản sẵn có</string>
+    <string name="confirm_style_title">Ưu tiên phong cách nấu</string>
+    <string name="confirm_cta">Tìm món ăn phù hợp ngay</string>
+
+    <!-- AI Suggestions -->
+    <string name="suggestions_title">Món Ngon Gợi Ý Từ AI</string>
+    <string name="suggestions_ask_ai_hint">Hỏi Trợ lý BếpAI (vd: thay nước dừa bằng gì?)</string>
+    <string name="suggestions_open_chat">Chat với Trợ lý BếpAI</string>
+
+    <!-- Recipe Detail -->
+    <string name="detail_servings_label">Khẩu phần</string>
+    <string name="detail_ingredients_title">Nguyên liệu chuẩn bị</string>
+    <string name="detail_add_shopping">Thêm đồ thiếu vào Danh sách đi chợ</string>
+    <string name="detail_steps_title">Các bước thực hiện</string>
+    <string name="detail_start_cooking">Bắt đầu nấu trực tiếp</string>
+
+    <!-- Live Cooking -->
+    <string name="live_title">Chế Độ Nấu Trực Tiếp</string>
+    <string name="live_read_step">Đọc bước</string>
+    <string name="live_prev">Bước trước</string>
+    <string name="live_next">Bước tiếp theo</string>
+    <string name="live_finish">Hoàn thành món!</string>
+
+    <!-- Create Recipe -->
+    <string name="create_title">Đăng Công Thức Mới</string>
+    <string name="create_ai_autofill">Tự động điền với BếpAI</string>
+    <string name="create_publish">Đăng công thức ngay</string>
+</resources>

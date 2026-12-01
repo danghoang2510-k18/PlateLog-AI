@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary-fixed-dim": "#ffb597", "on-secondary": "#ffffff", "surface-tint": "#a23f09", "primary": "#a23f09", "on-tertiary-fixed": "#2a1800", "surface-container-low": "#f6f3f2", "on-primary-container": "#602100", "surface": "#FFFFFF", "background-warm": "#FFF5EB", "surface-container-highest": "#e4e2e1", "tertiary": "#845400", "surface-container-lowest": "#ffffff", "on-tertiary-container": "#4c2f00", "primary-fixed": "#ffdbcd", "secondary": "#366945", "on-tertiary-fixed-variant": "#643f00", "on-error-container": "#93000a", "secondary-fixed": "#b8f0c3", "on-error": "#ffffff", "surface-bright": "#fcf9f8", "error": "#D9534F", "on-secondary-fixed-variant": "#1d502f", "on-tertiary": "#ffffff", "on-surface-variant": "#57423a", "surface-container-high": "#eae7e7", "on-secondary-fixed": "#00210d", "inverse-surface": "#303030", "secondary-fixed-dim": "#9dd3a8", "on-primary-fixed-variant": "#7d2d00", "success": "#36865A", "inverse-primary": "#ffb597", "text-secondary": "#777777", "secondary-light": "#E7F0E5", "border-subtle": "#EAE3DC", "on-surface": "#1b1c1c", "text-primary": "#242424", "warning": "#E9A23B", "error-container": "#ffdad6", "surface-variant": "#e4e2e1", "on-primary-fixed": "#360f00", "tertiary-container": "#d4902a", "primary-container": "#f47c45", "on-primary": "#ffffff", "inverse-on-surface": "#f3f0ef", "background": "#fcf9f8", "on-secondary-container": "#3a6d49", "on-background": "#1b1c1c", "outline": "#8a7268", "outline-variant": "#dec0b5", "tertiary-fixed": "#ffddb6", "surface-dim": "#dcd9d9", "primary-dark": "#DC6334", "tertiary-fixed-dim": "#ffb959", "secondary-container": "#b5edc0", "surface-container": "#f0eded" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-md": "1rem", "gutter": "1rem", "space-xl": "2rem", "space-lg": "1.5rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "margin": "1rem" }, fontFamily: { "label-lg": ["Inter"], "headline-lg": ["Inter"], "body-lg": ["Inter"], "title-md": ["Inter"], "body-md": ["Inter"], "display-md": ["Inter"], "title-lg": ["Inter"], "label-md": ["Inter"], "caption": ["Inter"], "display-lg": ["Inter"] }, fontSize: { "label-lg": ["14px", {"lineHeight": "18px", "fontWeight": "600"}], "headline-lg": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}], "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}], "title-md": ["18px", {"lineHeight": "24px", "fontWeight": "600"}], "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}], "display-md": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700"}], "title-lg": ["20px", {"lineHeight": "26px", "fontWeight": "600"}], "label-md": ["12px", {"lineHeight": "16px", "fontWeight": "500"}], "caption": ["11px", {"lineHeight": "14px", "fontWeight": "400"}], "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-background-warm text-on-surface font-body-md text-body-md flex flex-col min-h-screen selection:bg-primary-fixed"><header class="fixed top-0 w-full z-50 bg-background-warm/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="flex items-center justify-between px-margin h-6 text-on-surface-variant text-caption font-caption select-none"><span class="font-medium tracking-tight">09:41</span><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[14px]">signal_cellular_alt</span><span class="material-symbols-outlined text-[14px]">wifi</span><span class="material-symbols-outlined text-[14px]">battery_full</span></div></div><div class="h-14 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="BếpAI Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBFluyfhLteLKvIInUmDap8AlZdFWCCr_3Hu3T_bamZPSdulJxokXyDM-4NvSNxNwd0dsw8NMgljaBCOJMh5aG290Tb_rFiZ0mWi8ryUFd7h_YwFcm19WCbFW0WX1WQIbLFCX8ZEbFmcOUMGZIdJ0UO9UiPEFc1J7nlvtKCroQxUIVjn01weelVWY9C9JfE5IpwpA4tNMg94ebM-qt3Di9GBlzznR2ecyT00HGXBlXBjg"/><div class="flex flex-col"><span class="font-caption text-caption text-primary tracking-wide font-semibold uppercase">BếpAI Companion</span><span class="font-title-md text-title-md text-on-surface leading-tight">Ai Bếp</span></div></div><div class="flex items-center gap-space-xs"><button class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container-low transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span></button><a class="w-11 h-11 flex items-center justify-center rounded-full hover:opacity-90 transition-opacity" data-path="ca-nhan" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqtCAIqY2fnvBP8Zbtrveers3DVsNVVOLDWkL7tNK_AhiH7MlQ_7RB5Ls46MI4sEfShD6Xdm5wIlg6HvMrf3F2yHtio-jh-bJk7XHKktVW9htLFZxECAFu621heVQTKfdo12y6Iz9j4107EHfO3wxIv-gU7k3L4e3llibtibY3OZ8p51wfT341c3wDeplBgntOEYYDZWyT0DbLJc4scWcU378ToJuqCVed_thRrLqu"/></a></div></div></header><main class="flex-1 flex flex-col relative w-full px-margin pt-20 pb-28 bg-background-warm"><div class="flex flex-col w-full gap-space-lg pb-6">
+<!-- AI Header & Warm Greeting -->
+<section class="flex flex-col items-center text-center px-space-xs pt-space-xs">
+<div class="inline-flex items-center gap-space-xs px-3.5 py-1.5 rounded-full bg-secondary-light shadow-sm mb-space-sm animate-pulse">
+<span class="material-symbols-outlined text-[18px] text-secondary" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-label-md text-label-md text-secondary font-semibold tracking-wide">Trợ Lý BếpAI Vision 2.0</span>
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+      Hôm nay căn bếp có gì?
+    </h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-[320px] mt-1">
+      Hãy cho BếpAI xem những nguyên liệu bạn đang có trong tủ lạnh hoặc trên bàn bếp nhé.
+    </p>
+</section>
+<!-- Interactive Camera / Scan Experience Area -->
+<section class="relative w-full rounded-2xl bg-surface p-space-md shadow-md overflow-hidden">
+<!-- Ambient Warm Glow Background -->
+<div class="absolute -top-12 -right-12 w-44 h-44 rounded-full bg-primary-fixed/40 blur-2xl pointer-events-none"></div>
+<div class="absolute -bottom-10 -left-10 w-36 h-36 rounded-full bg-secondary-fixed/40 blur-2xl pointer-events-none"></div>
+<div class="relative flex flex-col items-center">
+<!-- Visual Scan Reticle Area -->
+<div class="relative w-full h-44 rounded-xl bg-surface-container-low flex flex-col items-center justify-center overflow-hidden mb-space-md">
+<!-- Background preview illustration with kitchen vibes -->
+<img class="absolute inset-0 w-full h-full object-cover opacity-25" data-alt="Warm top-down kitchen counter flatlay with fresh bell peppers, farm tomatoes, fresh herbs, garlic bulb, and ceramic cutting board bathed in natural morning window sunlight, high aesthetic culinary photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBg5opyep8AWHnGTf2W3eYjIo1Q7GzsAxXaPb_GkavtnFIiJaap4tzSHTAUc2c56zMCY61ZtRSVckhiqABxwyB5lOapdKi8m0QNGs5RBn7Q59oRdG7Vmdjxz8bkf4k9GZYWbIC1bifkGYqCIg5abwkuXAfTIfKaCrjF00Shhsymu0gXykaZ4UqHQZqs1BUGRad3VZSx6h8eBlRhX-tvIq7T_uqaLAm0_dE-pKBn67s3"/>
+<!-- Animated Scanner Beam Overlay -->
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-primary-container/20 to-transparent w-full h-8 transform -translate-y-full animate-[scan_3s_ease-in-out_infinite]"></div>
+<!-- Pulse Radar Circles -->
+<div class="relative flex items-center justify-center">
+<div class="absolute w-28 h-28 rounded-full bg-primary-fixed/50 animate-ping opacity-60"></div>
+<div class="w-20 h-20 rounded-full bg-primary-container/20 backdrop-blur-sm flex items-center justify-center shadow-sm">
+<div class="w-14 h-14 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-[30px]">document_scanner</span>
+</div>
+</div>
+</div>
+<div class="relative mt-2 px-3 py-1 rounded-full bg-surface/90 shadow-sm flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-success animate-pulse"></span>
+<span class="font-caption text-caption text-on-surface font-medium">BếpAI Vision sẵn sàng nhận diện</span>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="w-full flex flex-col gap-space-sm">
+<button class="w-full h-[52px] rounded-xl bg-primary-container hover:bg-primary-dark active:scale-[0.98] transition-all text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-space-sm shadow-md shadow-primary-container/30" id="btn-camera">
+<span class="material-symbols-outlined text-[22px]">photo_camera</span>
+<span>Chụp ảnh nguyên liệu ngay</span>
+</button>
+<button class="w-full h-[50px] rounded-xl bg-surface-container-lowest text-text-primary hover:bg-surface-container-low active:scale-[0.98] transition-all font-label-lg text-label-lg flex items-center justify-center gap-space-sm shadow-sm" id="btn-gallery">
+<span class="material-symbols-outlined text-[22px] text-secondary">image</span>
+<span>Chọn ảnh từ thư viện</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Manual Input Section -->
+<section class="flex flex-col gap-space-sm">
+<!-- Divider -->
+<div class="flex items-center gap-space-sm my-1">
+<div class="flex-1 h-px bg-surface-container-highest"></div>
+<span class="font-label-md text-label-md text-text-secondary uppercase tracking-wider">Hoặc nhập trực tiếp nguyên liệu</span>
+<div class="flex-1 h-px bg-surface-container-highest"></div>
+</div>
+<!-- Quick Search Input -->
+<div class="w-full flex items-center gap-space-xs p-1.5 rounded-xl bg-surface shadow-sm">
+<span class="material-symbols-outlined text-text-secondary text-[22px] ml-2">nutrition</span>
+<input class="flex-1 bg-transparent px-space-xs py-2 text-on-surface font-body-md text-body-md placeholder:text-text-secondary/70 focus:outline-none" id="ingredient-input" placeholder="Ví dụ: Trứng gà, cà chua, thịt heo..." type="text"/>
+<button class="w-10 h-10 rounded-lg bg-secondary-light text-secondary flex items-center justify-center active:scale-90 transition-transform" id="btn-add-ingredient">
+<span class="material-symbols-outlined text-[22px] font-bold">add</span>
+</button>
+</div>
+<!-- Pill Chips for Rapid Tap-to-Add -->
+<div class="flex flex-col gap-1.5 mt-1">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption text-text-secondary font-medium">Nguyên liệu quen thuộc hay có:</span>
+<span class="font-caption text-caption text-secondary font-semibold" id="counter-tag">Đã chọn: 0</span>
+</div>
+<div class="flex flex-wrap gap-2 pt-0.5" id="chips-container">
+<button class="chip-item inline-flex items-center gap-1 h-8 px-3 rounded-full bg-surface text-on-surface font-label-md text-label-md shadow-sm active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[16px] text-primary">add</span>
+<span>Trứng gà</span>
+</button>
+<button class="chip-item inline-flex items-center gap-1 h-8 px-3 rounded-full bg-surface text-on-surface font-label-md text-label-md shadow-sm active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[16px] text-primary">add</span>
+<span>Cà chua</span>
+</button>
+<button class="chip-item inline-flex items-center gap-1 h-8 px-3 rounded-full bg-surface text-on-surface font-label-md text-label-md shadow-sm active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[16px] text-primary">add</span>
+<span>Thịt ba chỉ</span>
+</button>
+<button class="chip-item inline-flex items-center gap-1 h-8 px-3 rounded-full bg-surface text-on-surface font-label-md text-label-md shadow-sm active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[16px] text-primary">add</span>
+<span>Hành lá</span>
+</button>
+<button class="chip-item inline-flex items-center gap-1 h-8 px-3 rounded-full bg-surface text-on-surface font-label-md text-label-md shadow-sm active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[16px] text-primary">add</span>
+<span>Đậu hũ non</span>
+</button>
+<button class="chip-item inline-flex items-center gap-1 h-8 px-3 rounded-full bg-surface text-on-surface font-label-md text-label-md shadow-sm active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[16px] text-primary">add</span>
+<span>Nấm rơm</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Helpful Camera Scanning Tip Banner -->
+<section class="w-full p-space-md rounded-xl bg-secondary-light shadow-sm flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-secondary/15 flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px] text-secondary" style="font-variation-settings: 'FILL' 1;">tips_and_updates</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-secondary font-semibold">Mẹo quét cực chuẩn</span>
+<p class="font-body-md text-body-md text-secondary/90 mt-0.5 leading-snug">
+        Trải đều các nguyên liệu ra bàn hoặc mở cửa tủ lạnh ở nơi đủ sáng để BếpAI nhận diện chính xác từng nhánh rau, quả ớt nhé!
+      </p>
+</div>
+</section>
+<!-- AI Core Capabilities Grid (2x2) -->
+<section class="flex flex-col gap-space-sm pt-space-xs">
+<div class="flex items-center justify-between">
+<h2 class="font-title-md text-title-md text-on-surface font-semibold">Sức mạnh công nghệ BếpAI</h2>
+<span class="font-caption text-caption text-primary font-medium">Bản quyền 2025</span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- Feature 1 -->
+<div class="flex flex-col p-space-md rounded-xl bg-surface shadow-sm gap-2">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">visibility</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Đa nguyên liệu</span>
+<p class="font-caption text-caption text-on-surface-variant leading-relaxed">
+          Tự động đọc và phân loại chính xác tới 15 nguyên liệu cùng 1 khung hình.
+        </p>
+</div>
+<!-- Feature 2 -->
+<div class="flex flex-col p-space-md rounded-xl bg-surface shadow-sm gap-2">
+<div class="w-10 h-10 rounded-lg bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[22px]">restaurant_menu</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Món ăn tối ưu</span>
+<p class="font-caption text-caption text-on-surface-variant leading-relaxed">
+          Ưu tiên công thức tận dụng 100% nguyên liệu sẵn có, giảm thiểu lãng phí.
+        </p>
+</div>
+<!-- Feature 3 -->
+<div class="flex flex-col p-space-md rounded-xl bg-surface shadow-sm gap-2">
+<div class="w-10 h-10 rounded-lg bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[22px]">swap_horizontal_circle</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Đề xuất thay thế</span>
+<p class="font-caption text-caption text-on-surface-variant leading-relaxed">
+          Không lo thiếu gia vị, AI chỉ cách biến tấu phù hợp với hương vị chuẩn.
+        </p>
+</div>
+<!-- Feature 4 -->
+<div class="flex flex-col p-space-md rounded-xl bg-surface shadow-sm gap-2">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[22px]">tune</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Tùy chỉnh vị giác</span>
+<p class="font-caption text-caption text-on-surface-variant leading-relaxed">
+          Điều chỉnh dễ dàng: ít dầu mỡ, ăn kiêng Eat-Clean, ăn chay hoặc cay vừa.
+        </p>
+</div>
+</div>
+</section>
+<!-- Interactive Quick Start Floating Toast / Trigger Preview -->
+<div class="hidden fixed bottom-24 left-margin right-margin z-40 bg-on-surface text-surface rounded-2xl p-space-md shadow-2xl flex items-center justify-between" id="quick-action-tray">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">soup_kitchen</span>
+</div>
+<div class="flex flex-col truncate">
+<span class="font-label-lg text-label-lg text-surface font-semibold truncate" id="tray-summary">3 nguyên liệu sẵn sàng</span>
+<span class="font-caption text-caption text-surface/70">Nhấn để tìm món ngay</span>
+</div>
+</div>
+<button class="px-4 py-2 rounded-xl bg-primary-container text-on-primary font-label-md text-label-md font-semibold active:scale-95 transition-transform shrink-0">
+      Tìm món ăn
+    </button>
+</div>
+</div>
+<script>
+  (function initAICookingLanding() {
+    const chips = document.querySelectorAll('.chip-item');
+    const counterTag = document.getElementById('counter-tag');
+    const tray = document.getElementById('quick-action-tray');
+    const traySummary = document.getElementById('tray-summary');
+    const input = document.getElementById('ingredient-input');
+    const btnAdd = document.getElementById('btn-add-ingredient');
+    const chipsContainer = document.getElementById('chips-container');
+    let selectedSet = new Set();
+
+    function updateState() {
+      const count = selectedSet.size;
+      counterTag.textContent = 'Đã chọn: ' + count;
+      if (count > 0) {
+        tray.classList.remove('hidden');
+        traySummary.textContent = count + ' nguyên liệu đã sẵn sàng';
+      } else {
+        tray.classList.add('hidden');
+      }
+    }
+
+    function toggleChip(button, name) {
+      if (selectedSet.has(name)) {
+        selectedSet.delete(name);
+        button.classList.remove('bg-primary-container', 'text-on-primary');
+        button.classList.add('bg-surface', 'text-on-surface');
+        const icon = button.querySelector('.material-symbols-outlined');
+        if (icon) {
+          icon.textContent = 'add';
+          icon.classList.remove('text-on-primary');
+          icon.classList.add('text-primary');
+        }
+      } else {
+        selectedSet.add(name);
+        button.classList.remove('bg-surface', 'text-on-surface');
+        button.classList.add('bg-primary-container', 'text-on-primary');
+        const icon = button.querySelector('.material-symbols-outlined');
+        if (icon) {
+          icon.textContent = 'check';
+          icon.classList.remove('text-primary');
+          icon.classList.add('text-on-primary');
+        }
+      }
+      updateState();
+    }
+
+    chips.forEach(chip => {
+      const label = chip.querySelector('span:last-child').textContent.trim();
+      chip.addEventListener('click', () => toggleChip(chip, label));
+    });
+
+    function addNewIngredient(text) {
+      const trimmed = text.trim();
+      if (!trimmed || selectedSet.has(trimmed)) return;
+      
+      const newChip = document.createElement('button');
+      newChip.className = 'chip-item inline-flex items-center gap-1 h-8 px-3 rounded-full bg-primary-container text-on-primary font-label-md text-label-md shadow-sm active:scale-95 transition-all';
+      newChip.innerHTML = '<span class="material-symbols-outlined text-[16px] text-on-primary">check</span><span>' + trimmed + '</span>';
+      
+      selectedSet.add(trimmed);
+      newChip.addEventListener('click', () => toggleChip(newChip, trimmed));
+      chipsContainer.prepend(newChip);
+      updateState();
+    }
+
+    if (btnAdd && input) {
+      btnAdd.addEventListener('click', () => {
+        addNewIngredient(input.value);
+        input.value = '';
+      });
+
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          addNewIngredient(input.value);
+          input.value = '';
+        }
+      });
+    }
+
+    const btnCamera = document.getElementById('btn-camera');
+    if (btnCamera) {
+      btnCamera.addEventListener('click', () => {
+        btnCamera.classList.add('scale-95');
+        setTimeout(() => btnCamera.classList.remove('scale-95'), 150);
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-4px_20px_rgba(36,36,36,0.06)]" data-active-classes="text-primary font-semibold"><div class="relative flex items-center justify-between h-20 px-gutter"><a class="flex-1 flex flex-col items-center justify-center min-h-[48px] text-text-secondary hover:text-on-surface transition-colors" data-path="trang-chu" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-caption text-caption mt-0.5">Trang chủ</span></a><a class="flex-1 flex flex-col items-center justify-center min-h-[48px] text-text-secondary hover:text-on-surface transition-colors" data-path="kham-pha" href="#"><span class="material-symbols-outlined text-[24px]">explore</span><span class="font-caption text-caption mt-0.5">Khám phá</span></a><div class="flex-1 flex items-center justify-center -mt-6"><a class="flex flex-col items-center justify-center w-14 h-14 rounded-full bg-primary-container text-on-primary shadow-[0_6px_20px_rgba(244,124,69,0.35)] active:scale-95 transition-transform" data-path="ai-bep" href="#"><span class="material-symbols-outlined text-[26px]">auto_awesome</span></a></div><a class="flex-1 flex flex-col items-center justify-center min-h-[48px] text-text-secondary hover:text-on-surface transition-colors" data-path="da-luu" href="#"><span class="material-symbols-outlined text-[24px]">bookmark</span><span class="font-caption text-caption mt-0.5">Đã lưu</span></a><a class="flex-1 flex flex-col items-center justify-center min-h-[48px] text-text-secondary hover:text-on-surface transition-colors" data-path="ca-nhan" href="#"><span class="material-symbols-outlined text-[24px]">account_circle</span><span class="font-caption text-caption mt-0.5">Cá nhân</span></a></div></nav></body></html>

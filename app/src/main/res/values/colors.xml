@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_warm">#FFF5EB</color>
+    <color name="background">#FCF9F8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_container_low">#F6F3F2</color>
+    <color name="surface_container">#F0EDED</color>
+    <color name="surface_container_high">#EAE7E7</color>
+    <color name="surface_container_highest">#E4E2E1</color>
+
+    <color name="primary">#A23F09</color>
+    <color name="primary_container">#F47C45</color>
+    <color name="primary_dark">#DC6334</color>
+    <color name="primary_fixed">#FFDBCD</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <color name="secondary">#366945</color>
+    <color name="secondary_light">#E7F0E5</color>
+    <color name="secondary_container">#B5EDC0</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <color name="tertiary">#845400</color>
+    <color name="tertiary_container">#D4902A</color>
+    <color name="tertiary_fixed">#FFDDB6</color>
+
+    <color name="text_primary">#242424</color>
+    <color name="on_surface">#1B1C1C</color>
+    <color name="on_surface_variant">#57423A</color>
+    <color name="text_secondary">#777777</color>
+    <color name="border_subtle">#EAE3DC</color>
+
+    <color name="success">#36865A</color>
+    <color name="warning">#E9A23B</color>
+    <color name="error">#D9534F</color>
+    <color name="error_container">#FFDAD6</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

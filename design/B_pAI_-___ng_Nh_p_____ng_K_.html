@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;min-height:100%;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface": "#FFFFFF", "text-secondary": "#777777", "inverse-on-surface": "#f3f0ef", "on-error": "#ffffff", "primary": "#a23f09", "on-tertiary-fixed": "#2a1800", "surface-tint": "#a23f09", "secondary": "#366945", "surface-container-highest": "#e4e2e1", "primary-container": "#f47c45", "text-primary": "#242424", "surface-container-low": "#f6f3f2", "on-surface-variant": "#57423a", "secondary-fixed": "#b8f0c3", "inverse-primary": "#ffb597", "on-primary": "#ffffff", "success": "#36865A", "on-error-container": "#93000a", "on-primary-container": "#602100", "secondary-light": "#E7F0E5", "outline": "#8a7268", "error": "#D9534F", "primary-dark": "#DC6334", "background-warm": "#FFF5EB", "primary-fixed": "#ffdbcd", "warning": "#E9A23B", "tertiary-fixed": "#ffddb6", "surface-container": "#f0eded", "tertiary": "#845400", "on-surface": "#1b1c1c", "on-primary-fixed": "#360f00", "secondary-container": "#b5edc0", "on-secondary": "#ffffff", "surface-container-high": "#eae7e7", "surface-variant": "#e4e2e1", "on-tertiary-fixed-variant": "#643f00", "background": "#fcf9f8", "border-subtle": "#EAE3DC", "surface-dim": "#dcd9d9", "surface-bright": "#fcf9f8", "on-tertiary-container": "#4c2f00", "on-secondary-container": "#3a6d49", "surface-container-lowest": "#ffffff", "inverse-surface": "#303030", "error-container": "#ffdad6", "on-tertiary": "#ffffff", "on-secondary-fixed": "#00210d", "on-background": "#1b1c1c", "secondary-fixed-dim": "#9dd3a8", "on-primary-fixed-variant": "#7d2d00", "on-secondary-fixed-variant": "#1d502f", "tertiary-container": "#d4902a", "tertiary-fixed-dim": "#ffb959", "outline-variant": "#dec0b5", "primary-fixed-dim": "#ffb597" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "space-sm": "0.5rem", "space-xl": "2rem", "gutter": "1rem", "space-lg": "1.5rem", "margin": "1rem", "space-md": "1rem" }, "fontFamily": { "body-md": ["Inter"], "body-lg": ["Inter"], "label-lg": ["Inter"], "title-lg": ["Inter"], "display-md": ["Inter"], "caption": ["Inter"], "display-lg": ["Inter"], "label-md": ["Inter"], "title-md": ["Inter"], "headline-lg": ["Inter"] }, "fontSize": { "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "18px", "fontWeight": "600" }], "title-lg": ["20px", { "lineHeight": "26px", "fontWeight": "600" }], "display-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "caption": ["11px", { "lineHeight": "14px", "fontWeight": "400" }], "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "500" }], "title-md": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-background-warm text-on-surface font-body-md text-body-md min-h-screen flex flex-col"><header class="fixed top-0 w-full z-50 bg-background-warm/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-14 px-margin flex items-center justify-between"><div class="flex items-center gap-space-xs"><button aria-label="Go back" class="w-11 h-11 -ml-2 rounded-full flex items-center justify-center text-on-surface hover:bg-surface/60 transition-colors" onclick="history.back()" type="button"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><h1 class="font-title-md text-title-md text-on-surface truncate">Login</h1></div><div class="flex items-center gap-space-sm"><button aria-label="Change language" class="h-9 px-space-sm rounded-full bg-surface/70 hover:bg-surface text-on-surface-variant flex items-center gap-space-xs transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">language</span><span class="font-label-md text-label-md font-medium uppercase">VI</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full px-margin pt-14 pb-safe bg-background-warm"><div class="flex flex-col w-full pb-space-xl">
+<!-- Top Utility Bar: Skip / Guest Explore -->
+<div class="flex items-center justify-between pt-space-xs pb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center gap-1 px-space-sm py-1 rounded-full bg-secondary-light text-secondary font-label-md text-label-md">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">eco</span>
+<span>Ẩm thực thông minh</span>
+</span>
+</div>
+<button class="px-space-md py-1.5 rounded-full bg-surface-container-low text-text-secondary hover:text-primary transition-colors font-label-md text-label-md flex items-center gap-1 active:scale-95 shadow-sm" type="button">
+<span>Để sau</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+<!-- Hero Identity Module -->
+<div class="relative overflow-hidden rounded-xl bg-surface p-space-md shadow-sm mb-space-md">
+<div class="absolute -right-8 -top-8 w-32 h-32 rounded-full bg-primary-fixed/30 blur-2xl pointer-events-none"></div>
+<div class="flex items-center gap-space-md">
+<!-- Animated Brand Flame & AI Pot Icon -->
+<div class="relative w-16 h-16 rounded-xl bg-gradient-to-br from-primary-container to-primary flex items-center justify-center shadow-md shadow-primary-container/30 shrink-0">
+<span class="material-symbols-outlined text-on-primary text-[34px]" style="font-variation-settings: 'FILL' 1;">soup_kitchen</span>
+<span class="material-symbols-outlined text-surface text-[14px] absolute top-2 right-2 animate-pulse" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-display-md text-display-md text-on-surface tracking-tight">BếpAI</span>
+<span class="px-1.5 py-0.5 rounded-md bg-primary-fixed text-primary font-caption text-caption uppercase tracking-wider font-bold">Smart</span>
+</div>
+<p class="font-label-md text-label-md text-text-secondary truncate">Trợ lý công thức &amp; kiểm kê tủ lạnh</p>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm bg-surface-container-low/70 rounded-lg p-space-sm flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary-container text-[20px] shrink-0" style="font-variation-settings: 'FILL' 1;">magic_button</span>
+<p class="font-caption text-caption text-on-surface-variant line-clamp-2">
+        Nấu ăn ngon mỗi ngày theo nguyên liệu sẵn có trong tủ lạnh của bạn với AI siêu nhạy.
+      </p>
+</div>
+</div>
+<!-- Segmented Control Tabs -->
+<div class="w-full bg-surface-container-high p-1 rounded-xl flex items-center justify-between mb-space-md">
+<button class="flex-1 py-2.5 rounded-lg font-label-lg text-label-lg text-center transition-all bg-surface text-primary shadow-sm flex items-center justify-center gap-1.5" id="tab-login-btn" onclick="switchAuthTab('login')" type="button">
+<span class="material-symbols-outlined text-[18px]">login</span>
+<span>Đăng nhập</span>
+</button>
+<button class="flex-1 py-2.5 rounded-lg font-label-lg text-label-lg text-center transition-all text-text-secondary hover:text-on-surface flex items-center justify-center gap-1.5" id="tab-register-btn" onclick="switchAuthTab('register')" type="button">
+<span class="material-symbols-outlined text-[18px]">person_add</span>
+<span>Đăng ký mới</span>
+</button>
+</div>
+<!-- Social Fast Access Section -->
+<div class="flex flex-col gap-space-sm mb-space-md">
+<!-- Google Button -->
+<button class="w-full h-12 px-space-md rounded-xl bg-surface hover:bg-surface-container-low shadow-sm active:scale-[0.99] transition-all flex items-center justify-center gap-3" type="button">
+<svg aria-hidden="true" class="w-5 h-5 shrink-0" viewbox="0 0 24 24">
+<path d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.8-2.4 3.66v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.15z" fill="#4285F4"></path>
+<path d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.24v3.15C3.26 21.36 7.33 24 12 24z" fill="#34A853"></path>
+<path d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.24C.45 8.16 0 9.98 0 12s.45 3.84 1.24 5.42l4.04-3.15z" fill="#FBBC05"></path>
+<path d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.33 0 3.26 2.64 1.24 6.58l4.04 3.15c.95-2.83 3.6-4.98 6.72-4.98z" fill="#EA4335"></path>
+</svg>
+<span class="font-label-lg text-label-lg text-text-primary">Tiếp tục với Google</span>
+</button>
+<!-- Facebook & Apple Duo Row -->
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- Facebook Button -->
+<button class="h-12 px-space-sm rounded-xl bg-surface hover:bg-surface-container-low shadow-sm active:scale-[0.99] transition-all flex items-center justify-center gap-2" type="button">
+<svg aria-hidden="true" class="w-5 h-5 shrink-0 fill-[#1877F2]" viewbox="0 0 24 24">
+<path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path>
+</svg>
+<span class="font-label-lg text-label-lg text-text-primary truncate">Facebook</span>
+</button>
+<!-- Apple Button -->
+<button class="h-12 px-space-sm rounded-xl bg-surface hover:bg-surface-container-low shadow-sm active:scale-[0.99] transition-all flex items-center justify-center gap-2" type="button">
+<svg aria-hidden="true" class="w-5 h-5 shrink-0 fill-on-surface" viewbox="0 0 24 24">
+<path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.62-.75 1.04-1.8 0.93-2.85-.9.04-1.99.6-2.63 1.35-.57.65-1.06 1.71-.93 2.73 1 .08 2.01-.48 2.63-1.23z"></path>
+</svg>
+<span class="font-label-lg text-label-lg text-text-primary truncate">Apple ID</span>
+</button>
+</div>
+</div>
+<!-- Warm Culinary Divider -->
+<div class="flex items-center gap-space-sm my-space-sm">
+<div class="flex-1 h-[1px] bg-surface-container-highest"></div>
+<span class="font-caption text-caption text-text-secondary uppercase tracking-wider">hoặc với email / số điện thoại</span>
+<div class="flex-1 h-[1px] bg-surface-container-highest"></div>
+</div>
+<!-- Interactive Form Body -->
+<form class="flex flex-col gap-space-md mt-space-sm" id="auth-form" onsubmit="event.preventDefault();">
+<!-- Register-Only Field: Full Name -->
+<div class="hidden flex-col gap-1.5" id="field-fullname">
+<label class="font-label-md text-label-md text-on-surface font-semibold flex items-center justify-between">
+<span>Họ và tên của bạn</span>
+<span class="text-primary font-caption text-caption">Bắt buộc</span>
+</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined text-[20px] text-text-secondary absolute left-3 pointer-events-none">badge</span>
+<input class="w-full h-[52px] pl-10 pr-4 rounded-xl bg-surface text-on-surface font-body-md text-body-md shadow-sm outline-none focus:bg-surface-bright focus:ring-0 placeholder:text-text-secondary/70 transition-all" placeholder="Ví dụ: Nguyễn Thị Mai" type="text"/>
+</div>
+</div>
+<!-- Universal Identifier Input -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold flex items-center justify-between">
+<span id="label-identifier">Email hoặc Số điện thoại</span>
+<span class="font-caption text-caption text-secondary flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[13px]">verified_user</span>
+          Bảo mật
+        </span>
+</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined text-[20px] text-text-secondary absolute left-3 pointer-events-none">alternate_email</span>
+<input class="w-full h-[52px] pl-10 pr-4 rounded-xl bg-surface text-on-surface font-body-md text-body-md shadow-sm outline-none focus:bg-surface-bright focus:ring-0 placeholder:text-text-secondary/70 transition-all" id="input-identifier" placeholder="bepai@amthuc.vn hoặc 0901 234 567" type="text"/>
+</div>
+</div>
+<!-- Password Input -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold">Mật khẩu</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined text-[20px] text-text-secondary absolute left-3 pointer-events-none">lock</span>
+<input class="w-full h-[52px] pl-10 pr-12 rounded-xl bg-surface text-on-surface font-body-md text-body-md shadow-sm outline-none focus:bg-surface-bright focus:ring-0 placeholder:text-text-secondary/70 transition-all" id="password-input" placeholder="Nhập mật khẩu (tối thiểu 8 ký tự)" type="password"/>
+<button aria-label="Toggle password visibility" class="absolute right-3 w-8 h-8 rounded-full flex items-center justify-center text-text-secondary hover:text-on-surface transition-colors" onclick="togglePasswordVisibility()" type="button">
+<span class="material-symbols-outlined text-[20px]" id="pwd-icon">visibility</span>
+</button>
+</div>
+</div>
+<!-- Register-Only Field: Referral / Kitchen Code -->
+<div class="hidden flex-col gap-1.5" id="field-referral">
+<label class="font-label-md text-label-md text-on-surface font-semibold flex items-center justify-between">
+<span>Mã quà tặng / Bạn bè giới thiệu</span>
+<span class="font-caption text-caption text-text-secondary">Không bắt buộc</span>
+</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined text-[20px] text-text-secondary absolute left-3 pointer-events-none">card_giftcard</span>
+<input class="w-full h-[52px] pl-10 pr-4 rounded-xl bg-surface text-on-surface font-body-md text-body-md shadow-sm outline-none focus:bg-surface-bright focus:ring-0 placeholder:text-text-secondary/70 uppercase transition-all" placeholder="Nhập mã nhận 100 công thức Premium" type="text"/>
+</div>
+</div>
+<!-- Utility Options Row (Remember Me / Forgot Pwd) -->
+<div class="flex items-center justify-between pt-0.5" id="options-row">
+<label class="flex items-center gap-2 cursor-pointer select-none">
+<input checked="" class="w-4 h-4 rounded text-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="font-label-md text-label-md text-text-secondary">Ghi nhớ đăng nhập</span>
+</label>
+<button class="font-label-md text-label-md text-primary font-semibold hover:underline" type="button">
+        Quên mật khẩu?
+      </button>
+</div>
+<!-- Action Section: Primary CTA & Biometrics -->
+<div class="flex items-center gap-space-sm pt-space-xs">
+<button class="flex-1 h-[52px] rounded-xl bg-primary-container hover:bg-primary-dark active:scale-[0.98] text-on-primary font-label-lg text-label-lg shadow-md shadow-primary-container/25 transition-all flex items-center justify-center gap-2" id="primary-cta-btn" type="submit">
+<span id="cta-text">Đăng nhập vào BếpAI</span>
+<span class="material-symbols-outlined text-[20px]">skillet</span>
+</button>
+<!-- Biometric Quick Auth Button -->
+<button aria-label="Đăng nhập bằng vân tay hoặc FaceID" class="w-[52px] h-[52px] rounded-xl bg-surface hover:bg-surface-container-low active:scale-95 shadow-sm flex items-center justify-center text-primary-container shrink-0 transition-all relative" id="biometric-btn" onclick="triggerBiometricFeedback()" type="button">
+<span class="material-symbols-outlined text-[26px]">fingerprint</span>
+<span class="absolute -top-1 -right-1 w-3 h-3 bg-success rounded-full ring-2 ring-surface"></span>
+</button>
+</div>
+</form>
+<!-- Visual Food Banner / Feature Highlight -->
+<div class="mt-space-lg rounded-xl bg-surface p-space-sm shadow-sm flex items-center gap-space-sm">
+<div class="w-14 h-14 rounded-lg bg-surface-container-high overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="A warm top-down aesthetic food photo of Vietnamese traditional caramelized braised pork with eggs (Thit Kho Tau) in an earthenware pot, garnished with green scallions and red chili, soft natural kitchen counter lighting, cozy home vibe, terracotta orange accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-xT7___mDmjBHAW6HwBTrNiQoFkcL1PstMEk0TmaX6g4FjmK6NY_E6lpmvdU9ajanDTgkv0pRxaqxYJNImY4ymMhmKTRO1Wo-hEHlHIB-UJKqVolU1AnFmm7HalJfsVL8assvrsYNLurQcFQgA2PnkBb9A79KTgXqiQyO2Ly77cuOZI9eHDJkWKaJ-aDcuB6zPrV9Vsd1QONjSRHj0cTjzvc5-IAw9LTIjNwINuwo"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">restaurant_menu</span>
+<span class="font-label-md text-label-md font-semibold truncate">Gợi ý món tối nay</span>
+</div>
+<p class="font-caption text-caption text-text-secondary truncate mt-0.5">Thịt kho trứng cút mềm béo chuẩn vị quê</p>
+</div>
+<span class="material-symbols-outlined text-text-secondary text-[18px]">bookmark_add</span>
+</div>
+<!-- Switch Context Footer -->
+<div class="mt-space-md text-center">
+<p class="font-body-md text-body-md text-text-secondary" id="switch-prompt">
+      Chưa có tài khoản?
+      <button class="text-primary font-semibold hover:underline ml-1" onclick="switchAuthTab('register')" type="button">
+        Đăng ký ngay
+      </button>
+</p>
+</div>
+<!-- Legal & Trust Statement -->
+<div class="mt-space-md pt-space-xs text-center px-space-sm">
+<p class="font-caption text-caption text-text-secondary/80 leading-relaxed">
+      Bằng việc tiếp tục, bạn đồng ý với 
+      <a class="underline text-on-surface-variant font-medium" href="#">Điều khoản sử dụng</a> 
+      và 
+      <a class="underline text-on-surface-variant font-medium" href="#">Chính sách bảo mật</a> 
+      của BếpAI. Dữ liệu bữa ăn được mã hoá an toàn.
+    </p>
+</div>
+<!-- Biometric Toast Notification -->
+<div class="fixed bottom-6 left-4 right-4 bg-on-surface text-surface py-3 px-4 rounded-xl shadow-xl flex items-center gap-3 transition-opacity duration-300 opacity-0 pointer-events-none z-50" id="bio-toast">
+<span class="material-symbols-outlined text-success text-[24px]">check_circle</span>
+<span class="font-label-md text-label-md">Đang mở khóa vân tay &amp; Face ID siêu tốc...</span>
+</div>
+</div>
+<script>
+  let currentAuthMode = 'login';
+
+  function switchAuthTab(mode) {
+    currentAuthMode = mode;
+    const loginBtn = document.getElementById('tab-login-btn');
+    const registerBtn = document.getElementById('tab-register-btn');
+    const fieldFullName = document.getElementById('field-fullname');
+    const fieldReferral = document.getElementById('field-referral');
+    const optionsRow = document.getElementById('options-row');
+    const ctaText = document.getElementById('cta-text');
+    const switchPrompt = document.getElementById('switch-prompt');
+    const biometricBtn = document.getElementById('biometric-btn');
+
+    if (mode === 'login') {
+      loginBtn.className = "flex-1 py-2.5 rounded-lg font-label-lg text-label-lg text-center transition-all bg-surface text-primary shadow-sm flex items-center justify-center gap-1.5";
+      registerBtn.className = "flex-1 py-2.5 rounded-lg font-label-lg text-label-lg text-center transition-all text-text-secondary hover:text-on-surface flex items-center justify-center gap-1.5";
+      
+      fieldFullName.classList.add('hidden');
+      fieldReferral.classList.add('hidden');
+      optionsRow.classList.remove('hidden');
+      ctaText.textContent = "Đăng nhập vào BếpAI";
+      biometricBtn.classList.remove('hidden');
+
+      switchPrompt.innerHTML = 'Chưa có tài khoản? <button type="button" onclick="switchAuthTab(\'register\')" class="text-primary font-semibold hover:underline ml-1">Đăng ký ngay</button>';
+    } else {
+      registerBtn.className = "flex-1 py-2.5 rounded-lg font-label-lg text-label-lg text-center transition-all bg-surface text-primary shadow-sm flex items-center justify-center gap-1.5";
+      loginBtn.className = "flex-1 py-2.5 rounded-lg font-label-lg text-label-lg text-center transition-all text-text-secondary hover:text-on-surface flex items-center justify-center gap-1.5";
+
+      fieldFullName.classList.remove('hidden');
+      fieldReferral.classList.remove('hidden');
+      optionsRow.classList.add('hidden');
+      ctaText.textContent = "Tạo tài khoản BếpAI";
+      biometricBtn.classList.add('hidden');
+
+      switchPrompt.innerHTML = 'Đã có tài khoản? <button type="button" onclick="switchAuthTab(\'login\')" class="text-primary font-semibold hover:underline ml-1">Đăng nhập ngay</button>';
+    }
+  }
+
+  function togglePasswordVisibility() {
+    const input = document.getElementById('password-input');
+    const icon = document.getElementById('pwd-icon');
+    if (input.type === 'password') {
+      input.type = 'text';
+      icon.textContent = 'visibility_off';
+    } else {
+      input.type = 'password';
+      icon.textContent = 'visibility';
+    }
+  }
+
+  function triggerBiometricFeedback() {
+    const toast = document.getElementById('bio-toast');
+    toast.classList.remove('opacity-0', 'pointer-events-none');
+    toast.classList.add('opacity-100');
+    setTimeout(() => {
+      toast.classList.remove('opacity-100');
+      toast.classList.add('opacity-0', 'pointer-events-none');
+    }, 2200);
+  }
+</script></main></body></html>
