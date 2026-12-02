@@ -1,8 +1,6 @@
 /build
 
-**/res/layout/*.xml
 !**/res/layout/activity_main.xml
 
 **/res/drawable
 
-**/ui
